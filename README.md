@@ -1,16 +1,27 @@
 ## Hi there 👋
 
-<!--
-**poojajoshi61199-eng/poojajoshi61199-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm **Pooja Vadiya**👋
+An Aspiring **Data Analyst** With **Bachelor Of Business Administration(BBA)** degree and Practical Accounting experience 
+I'm Passionate About turning Raw Business Data into meaningful insights and interactive dashboards
 
-Here are some ideas to get you started:
+**Currently working on:** Building end-to-end projects using SQL, EXCEL, POWER BI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Continuously improving:** Advance SQL querying, DAX data modeling, and Python  For Data Analysis
+
+**Looking For:** Entry-level **Data Analyst** Or **Data Analyst internship Opportunities**
+
+### Technical Skills
+
+**Databases & Querying:** SQL( MYSQL, SQL Server-Aggregate Function, Joins, Subqueries, CTEs, Window Functions )
+
+**Spreadsheets:** Advanced Excel ( Pivot Tables, XLookup,Index/Match,Power Query )
+
+**Data Visualization:** Power BI ( Data Modeling, Star Schema, Dax Measures, Dashboards )
+
+**Programming:** Python( Pandas, NumPy, Matplotlib, Seaborn )
+
+### How To Reach Me
+
+**LinkedIn:**  https://www.linkedin.com/in/pooja-vadiya-5817b1285
+
+**Email:** poojajoshi61199@gmail.com
